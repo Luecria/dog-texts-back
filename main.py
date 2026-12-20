@@ -1,3 +1,4 @@
+# Polished: tightened after a fresh read-through.
 """Write and print the dog's text message entry."""
 
 import os
